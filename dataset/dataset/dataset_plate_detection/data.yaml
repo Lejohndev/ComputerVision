@@ -1,0 +1,9 @@
+# YOLO Dataset Configuration for License Plate Detection
+
+path: D:\dataset\dataset_plate_detection
+
+train: train/images
+val: val/images
+
+nc: 1 # number of classes
+names: ["license_plate"]
